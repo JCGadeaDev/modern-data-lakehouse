@@ -1,0 +1,26 @@
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Go
+*.exe
+*.test
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Data
+datasets/bronze/*
+datasets/silver/*
+datasets/gold/*
+
+# OS
+.DS_Store
+Thumbs.db
